@@ -35,7 +35,7 @@
 *Draw and visualize maps*  
 
 [Psycopg2](https://pypi.python.org/pypi/psycopg2)  
-*Python-PostgreSQL database adapter  
+*Python-PostgreSQL database adapter*  
 
 ### Other Resources
 [Compilation](https://github.com/SpatialPython/spatial_python/blob/master/packages.md)  

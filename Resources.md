@@ -13,6 +13,8 @@
 
 [matplotlib](https://matplotlib.org/)  
 [seaborn](http://seaborn.pydata.org/)  
+[Bokeh](https://bokeh.pydata.org/en/latest/)  
+
 
 ## Geospatial Libraries
 
@@ -29,5 +31,3 @@
 [Pysal](http://pysal.readthedocs.io/en/latest/index.html)  
 [Cartopy](http://scitools.org.uk/cartopy/docs/latest/index.html)  
 [Psycopg2](https://pypi.python.org/pypi/psycopg2)  
-
-[Compilation](https://github.com/SpatialPython/spatial_python/blob/master/packages.md)

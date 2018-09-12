@@ -1,3 +1,4 @@
 Welcome to the python wiki!
 
-## Site Contents
+## Site Contents  
+[Learn it](Learn)

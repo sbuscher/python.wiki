@@ -1,5 +1,3 @@
-### Libraries  
-
 [GDAL](https://pypi.python.org/pypi/GDAL)  
 *Geospatial Data Abstraction Library* 
 

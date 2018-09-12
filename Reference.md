@@ -1,6 +1,6 @@
 # Reference and Learning
 
-[The Zen of Python](https://legacy.python.org/dev/peps/pep-0020/
+[The Zen of Python](https://legacy.python.org/dev/peps/pep-0020/)  
 
 [Python 3.7.0 documentation](https://docs.python.org/3/)  
 [Python 2.7.15 documentation](https://docs.python.org/2/)  

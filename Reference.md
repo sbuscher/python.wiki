@@ -7,4 +7,7 @@
 
 [Python Tips](http://book.pythontips.com/en/latest/index.html)  
 
-[Matplotlib](https://matplotlib.org/)
+## Visualization Libraries  
+
+[matplotlib](https://matplotlib.org/)  
+[seaborn](http://seaborn.pydata.org/)  
